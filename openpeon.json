@@ -1,0 +1,127 @@
+{
+  "cesp_version": "1.0",
+  "name": "sc_wraith",
+  "display_name": "StarCraft Wraith",
+  "version": "1.0.0",
+  "author": {
+    "name": "kschmidtjr1",
+    "github": "kschmidtjr1"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/WraithAwaitingLaunchOrders.mp3",
+          "label": "Wraith awaiting launch orders.",
+          "sha256": "fb99360cbc898bd65f4c5452ff755c71fd5fad4016ba66940b7dd095ab57af74"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/CoordinatesReceived.mp3",
+          "label": "Coordinates received.",
+          "sha256": "e7d0b48372c664fb656542838d0a2188f8fe5a72b5a923d9a8f62cf41c8d8d3d"
+        },
+        {
+          "file": "sounds/AttackFormation.mp3",
+          "label": "Attack formation.",
+          "sha256": "060b1663efb5584cdc99b2be19bbdc077085a8869ff16049b93e7cde470ba1ee"
+        },
+        {
+          "file": "sounds/Roger.mp3",
+          "label": "Roger.",
+          "sha256": "180d05dc73d8d222459908f16690f81bab8d0238c943b158478e0f8cbadf2271"
+        },
+        {
+          "file": "sounds/VectorLockedIn.mp3",
+          "label": "Vector, locked in.",
+          "sha256": "1260ef35fdc32f875adeaa618107f3d8946edb300b50e66c46ec67e42601df5f"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/ReportingIn.mp3",
+          "label": "Reporting in.",
+          "sha256": "e04bda9ef84d0e08b1ab9906c7d860e808cc31b46b9e99eb42284b4382b3a20f"
+        },
+        {
+          "file": "sounds/StandingBy.mp3",
+          "label": "Standing by.",
+          "sha256": "1d339d125909399229484da740b66963f75ff19a07c405d863a90920c77a215a"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/Death1.mp3",
+          "label": "Death",
+          "sha256": "a58c42f7791efb0646f390a0bb6f84a4fba47890e0e87748c66d1252a30d452d"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/GoAheadCommand.mp3",
+          "label": "Go ahead command.",
+          "sha256": "558dd6d018f8d6ac83b75830a5f7efe97e7bf855acd497731d8b4d3510768f29"
+        },
+        {
+          "file": "sounds/TransmitCoordinates.mp3",
+          "label": "Transmit coordinates.",
+          "sha256": "d9b76a4497fb972d7965a3265a3a05d03c8819bcf22ca7b68306ce4dd3d3a2a2"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/LastTransmission.mp3",
+          "label": "Last transmission... breakin' up... come back.",
+          "sha256": "3cf4d9e7aa251a548c82fc7478228e0eeeb900274c4f858f0ceac7d3858322bf"
+        },
+        {
+          "file": "sounds/WhyAmISoGood.mp3",
+          "label": "I'm just curious, why am I so good?",
+          "sha256": "a45cd9900d3585456fe0f21cd02a16826676e6ef4eaaba99e62ac531e6141cd1"
+        },
+        {
+          "file": "sounds/GottaGetMeOneOfThese.mp3",
+          "label": "I gotta get me one of these.",
+          "sha256": "67f6108cfbf41489f6b726dc9a96fae7d1e84076807900da3fac40c0418ede26"
+        },
+        {
+          "file": "sounds/BestStarfighter.mp3",
+          "label": "You know who the best star fighter in the fleet is?",
+          "sha256": "32af6617c622a2f4ec96c6fe012dafb8960f4b694f65555dec5de493404cc6fc"
+        },
+        {
+          "file": "sounds/YoursTruly.mp3",
+          "label": "Yours truly.",
+          "sha256": "f1ef389db6ad990e3ed725418378a158c4dad799eb0172d8bd2ed02d62fd26cb"
+        },
+        {
+          "file": "sounds/IAmInvincible.mp3",
+          "label": "I am invincible, that's right.",
+          "sha256": "44da4a26e9bbe800a82a0c6a00660adf79e636a77711fece6e84b5c7107ba215"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/EverybodysGottaDie.mp3",
+          "label": "Everybody's gotta die sometime, Red.",
+          "sha256": "10c6a0e78a948071c3bb9c84e5343b7997d4f2baf8eadf2d9cdac9a904a6d8f7"
+        }
+      ]
+    }
+  }
+}
